@@ -4,8 +4,4 @@ Cross-Origin Read Blocking (CORB) blocked cross-origin response https://raw.gith
 ```
 For help, go to:<br>https://www.chromestatus.com/feature/5629709824032768<br>and<br>https://www.chromium.org/Home/chromium-security/corb-for-developers
 <br>
-You may use the command prompt:
-```
---disable-features=CrossSiteDocumentBlockingAlways,CrossSiteDocumentBlockingIfIsolating
-```
-It will help you bypass CORB.
+To bypass CORB, Enable<br>chrome://flags/#cors-for-content-scripts<br>and<br>chrome://flags/#force-empty-CORB-and-CORS-allowlist
